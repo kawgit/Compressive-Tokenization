@@ -1,5 +1,7 @@
 # Compressive Tokenization
 
+**Final project blog post:** [Compressing an Image One Choice at a Time](docs/Compressing_an_Image_Final_Updated.docx) (Word document).
+
 Code for *Training flow matching models to be lossy image compressors*. This branch (`main`) holds Part 1 of the
 talk: the recursive log k-means tree (binary and V-way splits, one frozen network per depth and Lloyd step), the
 flow-model denoising of its decoded cells, the codec benchmark, and the priors we trained over its tokens. Part 2,
